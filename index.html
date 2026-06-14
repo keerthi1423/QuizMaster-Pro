@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Quiz Master Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</head>
+<body>
+
+<button id="themeToggle">🌙 Dark Mode</button>
+
+<div class="container">
+
+    <h1>🧠 Quiz Master Pro</h1>
+<p class="subtitle">Test your HTML, CSS and JavaScript knowledge</p>
+
+    <!-- Category Selection -->
+    <div id="categoryScreen">
+        <h2>Select a Category</h2>
+
+        <button class="category-btn" onclick="startQuiz('html')">HTML</button>
+
+        <button class="category-btn" onclick="startQuiz('css')">CSS</button>
+
+        <button class="category-btn" onclick="startQuiz('js')">JavaScript</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quizScreen" class="hidden">
+
+        <div class="top-bar">
+            <span id="questionCount">Question 1/5</span>
+            <span id="timer">15s</span>
+        </div>
+
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+
+        <h2 id="question"></h2>
+
+        <div id="answerButtons"></div>
+
+        <button id="nextBtn">Next Question</button>
+
+    </div>
+
+    <!-- Result Screen -->
+    <div id="resultScreen" class="hidden">
+        <img src="images/trophy.png" class="trophy" alt="Trophy">
+
+        <h2>🎉 Quiz Finished</h2>
+
+        <p id="finalScore"></p>
+
+        <p id="percentage"></p>
+
+        <p id="message"></p>
+
+        <p>
+            🏆 High Score:
+            <span id="highScore"></span>
+        </p>
+
+        <button onclick="restartQuiz()">Restart Quiz</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
